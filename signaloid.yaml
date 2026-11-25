@@ -1,0 +1,28 @@
+MinimumCore:
+      Class: C0Pro
+      Microarchitecture: Mercury
+      DependencyTracking: Advanced
+      MemorySize: 256000
+      Precision: 32
+
+TraceVariables:
+    - File: "main.c"
+      LineNumber: 41
+      Expression: "outputVariables[0:2]"
+
+BenchmarkingVariables:
+    - VariableName: outputVariables[0]
+      VariableDescription: Probability that the flower is Iris setosa
+      OutputObject: Distribution
+      CommandLineArguments: -S 0
+    - VariableName: outputVariables[1]
+      VariableDescription: Probability that the flower is Iris versicolor
+      OutputObject: Distribution
+      CommandLineArguments: -S 1
+    - VariableName: outputVariables[2]
+      VariableDescription: Probability that the flower is Iris virginica
+      OutputObject: Distribution
+      CommandLineArguments: -S 2
+
+BenchmarkingAllOutputs:
+    - CommandLineArguments: -S 3
